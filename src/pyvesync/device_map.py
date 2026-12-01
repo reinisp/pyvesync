@@ -749,6 +749,25 @@ humidifier_modules = [
         setup_entry='LUH-M101S-WEUR',
     ),
     HumidifierMap(
+        class_name='VeSyncHumid1000S',
+        dev_types=['LUH-N451S-WEU'],
+        features=[
+            HumidifierFeatures.NIGHTLIGHT,
+            HumidifierFeatures.NIGHTLIGHT_BRIGHTNESS,
+            HumidifierFeatures.AUTO_STOP,
+        ],
+        mist_modes={
+            HumidifierModes.AUTO: 'auto',
+            HumidifierModes.SLEEP: 'sleep',
+            HumidifierModes.MANUAL: 'manual',
+        },
+        mist_levels=list(range(1, 10)),
+        device_alias='NeoClassic 450S EU',
+        model_display='NeoClassic Series EU',
+        model_name='NeoClassic 450S EU',
+        setup_entry='LUH-N451S-WEU',
+    ),
+    HumidifierMap(
         class_name='VeSyncSuperior6000S',
         dev_types=['LEH-S601S-WUS', 'LEH-S601S-WUSR', 'LEH-S601S-WEUR', 'LEH-S602S-WUS'],
         features=[HumidifierFeatures.DRYING_MODE, HumidifierFeatures.AUTO_STOP],
